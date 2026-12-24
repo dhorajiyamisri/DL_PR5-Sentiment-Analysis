@@ -62,6 +62,26 @@ The following architecture diagram illustrates the complete workflow of the IMDB
 - Analyze performance across different review lengths.
 - Build a reusable sentiment prediction function.
 
+## 🔍 Explore Codebase
+
+Want to explore the complete project structure and source code?
+
+Use the following tools to understand the project visually and inspect its codebase.
+
+| Tool | Purpose | Link |
+|---|---|---|
+| GitDiagram | Visual project architecture and file relationships | [View Diagram](https://gitdiagram.com/dhorajiyamisri/dl_pr5-sentiment-analysis) |
+| Gitingest | Repository summary, directory structure and source code digest | [Explore Codebase](https://gitingest.com/dhorajiyamisri/DL_PR5-Sentiment-Analysis) |
+
+**Why explore with Gitingest?**
+
+- Understand the repository directory structure.
+- Inspect the source files in a consolidated format.
+- Review the overall codebase more easily.
+- Generate a code digest suitable for AI-assisted code understanding.
+
+
+
 ## 📂 Dataset
 
 **Dataset:** IMDB Movie Reviews Dataset
