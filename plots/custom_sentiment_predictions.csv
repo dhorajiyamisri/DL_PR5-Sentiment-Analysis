@@ -1,0 +1,7 @@
+Review,Predicted Sentiment,Positive Probability
+This movie was absolutely amazing and I loved every moment.,Positive,0.99
+This was the worst movie I have ever watched.,Negative,0.0143
+This film is not good.,Positive,0.8589
+I don't think this movie is bad.,Negative,0.3283
+What a wonderful movie! I almost fell asleep.,Negative,0.2296
+Good movie.,Positive,0.9987
