@@ -35,7 +35,7 @@ Rather than focusing only on model accuracy, this project provides a practical c
 The following architecture diagram illustrates the complete workflow of the IMDB Sentiment Analysis project, from raw movie reviews to model evaluation and final recommendation.
 
 <p align="center">
-  <img src="assets/project-architecture.png" alt="IMDB Sentiment Analysis Project Architecture" width="100%">
+  <img src="assets/project-architecture.png" alt="IMDB Sentiment Analysis Project Architecture" width="80%">
 </p>
 
 **Workflow Overview:**
