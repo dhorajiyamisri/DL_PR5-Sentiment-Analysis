@@ -30,6 +30,25 @@ The project also investigates important Deep Learning concepts such as vanishing
 
 Rather than focusing only on model accuracy, this project provides a practical comparison of architecture complexity, parameter count, training performance and sequence-length robustness.
 
+## 🏗️ Project Architecture & Workflow
+
+The following architecture diagram illustrates the complete workflow of the IMDB Sentiment Analysis project, from raw movie reviews to model evaluation and final recommendation.
+
+<p align="center">
+  <img src="assets/project-architecture.png" alt="IMDB Sentiment Analysis Project Architecture" width="100%">
+</p>
+
+**Workflow Overview:**
+
+1. **Dataset Input:** Load the IMDB movie review dataset.
+2. **Text Preprocessing:** Clean reviews, tokenize text and prepare padded sequences.
+3. **Model Training:** Train ANN, SimpleRNN, LSTM, Stacked LSTM and GRU architectures.
+4. **Experiments:** Analyze gradient flow, sequence length and hidden-unit sensitivity.
+5. **Evaluation:** Compare models using Accuracy, Precision, Recall, F1-Score and ROC-AUC.
+6. **Final Analysis:** Perform error analysis, custom predictions and model recommendation.
+
+🔗 **Explore the Interactive Architecture:** [View Project Diagram](https://gitdiagram.com/dhorajiyamisri/dl_pr5-sentiment-analysis)
+
 ## 🎯 Project Objectives
 
 - Understand the fundamentals of sequential text processing.
